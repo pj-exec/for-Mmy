@@ -80,8 +80,9 @@
         <div class="photo-placeholder"><span>♡</span><p>A favorite moment goes here</p></div>
         <div class="photo-placeholder lavender"><span>✿</span><p>Another memory to keep</p></div>
       </div>
-      <input id="photoInput" type="file" accept="image/*" multiple hidden />
-      <p class="photo-hint">Photos you add are saved in this browser on this device. Add the actual image files to the website folder too if you want permanent photos for everyone who visits.</p>
+      <input id="photoInput" type="file" accept="image/jpeg,image/png,image/gif,image/webp" multiple hidden />
+      <p class="photo-status" id="photoStatus" role="status" aria-live="polite"></p>
+      <p class="photo-hint">Photos you add are saved on the website, so everyone who visits can see them. Large photos are made smaller automatically.</p>
     </section>
 
     <section class="reasons-section section-wrap" id="little-things">
